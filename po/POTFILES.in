@@ -3,8 +3,8 @@ src/main/linux/tools.c
 src/main/macos/tools.c
 src/main/tools.c
 src/main/builder.c
-src/main/main.c
 src/main/placeholders.c
+src/main/main.c
 src/objects/actions/abstract.c
 src/objects/actions/button.c
 src/objects/actions/clipboard.c
